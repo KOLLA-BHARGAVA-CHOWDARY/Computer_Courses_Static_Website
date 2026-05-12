@@ -1,0 +1,266 @@
+*{
+	margin:0px;
+	padding:0px;
+}
+
+.topheader
+{
+	background-color:grey;
+	height:35px;
+	padding-top:10px;
+	padding-left:5px;
+	padding-right:5px;
+}
+
+.left
+{
+	float:left;
+}
+
+.right
+{
+	float:right;
+}
+
+.header
+{
+	height:100px;
+	/*border:1px solid black;*/
+}
+
+.row
+{
+	width:100%;
+	padding-top:10px;
+}
+
+.hpart1
+{
+	width:5%;
+	float:left;
+}
+
+.header img
+{
+	width:80px;
+	height:80px;
+}
+
+.hpart2
+{
+	width:50%;
+	float:left;
+	font-size:50px;
+	font-family:impact;
+	padding-top:5px;
+	padding-left:5px;
+	color:red;
+}
+
+.hpart3
+{
+	width:10%;
+	float:right;
+	background-color:red;
+	font-weight:bold;
+	margin-right:15px;
+	margin-top:20px;
+	text-align:center;
+	border-radius:10px;
+	padding:8px;
+}
+
+.login
+{
+	text-decoration:none;
+	color:black;
+}
+
+.hpart3:hover
+{
+	background-color:yellow;
+}
+
+.menubar
+{
+	background-color:grey;
+	height:35px;
+}
+
+.menubar ul
+{
+	width=100%;
+	list-style-type:none;
+}
+
+.menubar ul li
+{
+	float:left;
+}
+
+.menubar ul li a
+{
+	display:block;
+	text-decoration:none;
+	color:yellow;
+	font-size:18px;
+	font-weight:bold;
+	font-family:arial;
+	padding:7px 50px;
+}
+
+.menubar ul li a:hover
+{
+	background-color:black;
+}
+
+.bodypart
+{
+	height:650px;
+}
+
+.sectitle
+{
+	text-align:center;
+	font-family:arial;
+	color:red;
+}
+
+.courses
+{
+	width:80%;
+	margin: 0 auto auto;
+}
+
+.coursediv
+{
+	width:20%;
+	border:1px solid red;
+	box-shadow:3px 6px yellow;
+	height:200px;
+	border-radius:10px;
+	float:left;
+	margin:3% 2%;
+	text-align:center;
+}
+
+.coursediv img
+{
+	width:100%;
+	border-radius:10px;
+	height:70%;
+}
+
+.coursediv a
+{
+	text-decoration:none;
+	color:black;
+	font-family:calibri;
+	font-weight:bold;
+}
+
+.enroll
+{
+	background-color:green;
+	padding:5px;
+	margin-top:3px;
+	border-radius:15px;
+	width:100px;
+	font-weight:bold;
+}
+
+.form1
+{
+	text-align:center;
+	border:solid 1px red;
+	margin-left:500px;
+	margin-right:500px;
+	background-color:gray;
+	padding-top:10px;
+	border-radius:15px;
+	margin-top:150px;
+}
+
+.form1 input
+{
+	width:200px;
+}
+
+.submit
+{
+	background-color:green;
+	font-weight:bold;
+	border-radius:15px;
+}
+
+.err
+{
+	text-align:center;
+	color:red;
+	font-weight:bold;
+}
+
+.success img
+{
+	width:200px;
+	height:300px;
+	margin-right:20px;
+}
+
+.about
+{
+	width:80%;
+	margin:0 auto;
+	text-align:center;
+}
+
+.h
+{
+	color:blue;
+}
+
+.footer
+{
+	background-color:black;
+	height:300px;
+	padding:20px;
+}
+
+.head
+{
+	color:yellow
+}
+
+.part20
+{
+	width:20%;
+	margin-right:80px;
+	float:left;
+
+}
+
+.part20 a
+{
+	text-decoration:none;
+	color:white;
+}
+
+.part40
+{
+	width:40%;
+	color:white;
+	float:left;
+}
+
+.footerform
+{
+	width:380px;
+}
+
+.btn
+{
+	background-color:gray;
+	font-weight:bold;
+	padding:3px;
+}
+
